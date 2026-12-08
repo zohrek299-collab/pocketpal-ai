@@ -1,3 +1,4 @@
+  (هوش مصنوعی با قابلیت آفلاین) 
 <div align="center">
 
 <img src="src/assets/pocketpal-dark-v2.png" alt="PocketPal AI logo" width="120" />
